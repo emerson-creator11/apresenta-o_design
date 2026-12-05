@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: #0f172a;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.link-menu {
+    color: #cbd5e1;
+    font-weight: 500;
+}
+
+.link-menu:hover {
+    color: white;
+}
+
+/* Área de Detalhes */
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.box-detalhes {
+    background-color: white;
+    border-radius: 10px;
+    padding: 35px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.coluna-imagem {
+    flex: 1;
+    min-width: 280px;
+}
+
+.coluna-imagem img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.coluna-info {
+    flex: 1;
+    min-width: 280px;
+}
+
+.coluna-info h2 {
+    font-size: 1.9rem;
+    margin-bottom: 10px;
+}
+
+.preco-destaque {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #0284c7;
+    margin-bottom: 20px;
+}
+
+.texto-descricao {
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.lista-caracteristicas {
+    list-style: none;
+    margin-bottom: 25px;
+    color: #334155;
+}
+
+.lista-caracteristicas li {
+    margin-bottom: 8px;
+}
+
+.label-campo {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.campo-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.btn-comprar {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #0284c7;
+    color: white;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.btn-comprar:hover {
+    background-color: #0369a1;
+}
+
+/* Rodapé */
+.rodape {
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+    color: #64748b;
+    font-size: 0.9rem;
+}

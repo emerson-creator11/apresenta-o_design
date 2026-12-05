@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Produto - UrbanTee</title>
+    <!-- CSS exclusivo da página de produto -->
+    <link rel="stylesheet" href="produto.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <a href="index.html" class="logo">Urban<span>Tee</span></a>
+        <nav>
+            <a href="index.html" class="link-menu">← Voltar para a Loja</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="box-detalhes">
+            <!-- Imagem do Produto -->
+            <div class="coluna-imagem">
+                <img id="detalhe-imagem" src="https://placehold.co/400x450/1e293b/ffffff?text=Camiseta+Preta" alt="Foto da Camiseta">
+            </div>
+
+            <!-- Textos e Escolha -->
+            <div class="coluna-info">
+                <h2 id="detalhe-nome">Camiseta Básica Preta</h2>
+                <p class="preco-destaque" id="detalhe-preco">R$ 59,90</p>
+                
+                <p class="texto-descricao" id="detalhe-descricao">
+                    Camiseta confeccionada em 100% algodão penteado fio 30.1. 
+                    Modelagem confortável, costura reforçada na gola e tecido que não desbota facilmente.
+                </p>
+
+                <ul class="lista-caracteristicas">
+                    <li><strong>Material:</strong> 100% Algodão</li>
+                    <li><strong>Gola:</strong> Redonda</li>
+                    <li><strong>Origem:</strong> Nacional</li>
+                </ul>
+
+                <label for="escolha-tamanho" class="label-campo">Escolha o Tamanho:</label>
+                <select id="escolha-tamanho" class="campo-input">
+                    <option value="P">P - Pequeno</option>
+                    <option value="M" selected>M - Médio</option>
+                    <option value="G">G - Grande</option>
+                    <option value="GG">GG - Extra Grande</option>
+                </select>
+
+                <a href="comprar.html" id="btn-ir-comprar" class="btn-comprar">Comprar Agora</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <p>Projeto UrbanTee &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

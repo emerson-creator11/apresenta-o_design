@@ -1,1 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanTee - Loja de Camisetas</title>
+    <!-- CSS exclusivo da página inicial -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
 
+    <header class="cabecalho">
+        <a href="index.html" class="logo">Urban<span>Tee</span></a>
+        <nav>
+            <a href="index.html" class="link-menu">Início</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <h2>Estilo simples, conforto máximo.</h2>
+        <p>Escolha sua camiseta favorita abaixo.</p>
+    </section>
+
+    <main class="container">
+        <h2 class="titulo-secao">Catálogo de Camisetas</h2>
+
+        <div class="grade-produtos">
+            
+            <!-- Produto 1 -->
+            <article class="card-produto" id="produto-1">
+                <img src="https://placehold.co/300x350/1e293b/ffffff?text=Camiseta+Preta" alt="Camiseta Básica Preta" class="foto-produto">
+                <h3 class="nome-produto">Camiseta Básica Preta</h3>
+                <p class="preco-produto">R$ 59,90</p>
+                
+                <div class="grupo-botoes">
+                    <a href="produto.html?id=1" class="btn-detalhes">Ver Informações</a>
+                    <a href="comprar.html?id=1" class="btn-comprar">Comprar</a>
+                </div>
+            </article>
+
+            <!-- Produto 2 -->
+            <article class="card-produto" id="produto-2">
+                <img src="https://placehold.co/300x350/f8fafc/0f172a?text=Camiseta+Branca" alt="Camiseta Off-White" class="foto-produto">
+                <h3 class="nome-produto">Camiseta Off-White</h3>
+                <p class="preco-produto">R$ 64,90</p>
+                
+                <div class="grupo-botoes">
+                    <a href="produto.html?id=2" class="btn-detalhes">Ver Informações</a>
+                    <a href="comprar.html?id=2" class="btn-comprar">Comprar</a>
+                </div>
+            </article>
+
+            <!-- Produto 3 -->
+            <article class="card-produto" id="produto-3">
+                <img src="https://placehold.co/300x350/3b82f6/ffffff?text=Camiseta+Azul" alt="Camiseta Azul Marinho" class="foto-produto">
+                <h3 class="nome-produto">Camiseta Azul Marinho</h3>
+                <p class="preco-produto">R$ 69,90</p>
+                
+                <div class="grupo-botoes">
+                    <a href="produto.html?id=3" class="btn-detalhes">Ver Informações</a>
+                    <a href="comprar.html?id=3" class="btn-comprar">Comprar</a>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <p>Projeto UrbanTee &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

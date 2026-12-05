@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra - UrbanTee</title>
+    <!-- CSS exclusivo da página de compra -->
+    <link rel="stylesheet" href="comprar.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <a href="index.html" class="logo">Urban<span>Tee</span></a>
+        <nav>
+            <a href="index.html" class="link-menu">← Cancelar e Voltar</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="titulo-secao">Finalizar Compra</h2>
+
+        <div class="box-checkout">
+            
+            <!-- Resumo do Pedido -->
+            <div class="resumo-produto">
+                <h3>Resumo do Pedido</h3>
+                <p><strong>Produto:</strong> <span id="checkout-nome">Camiseta Básica Preta</span></p>
+                <p><strong>Valor Unitário:</strong> R$ <span id="checkout-preco">59.90</span></p>
+                
+                <label for="checkout-qtd" class="label-campo">Quantidade:</label>
+                <input type="number" id="checkout-qtd" class="campo-input" value="1" min="1" max="10">
+
+                <hr class="divisor">
+                <p class="total-final">Total a pagar: R$ <span id="checkout-total">59.90</span></p>
+            </div>
+
+            <!-- Formulário de Dados do Cliente -->
+            <form id="form-compra" class="formulario-cliente">
+                <h3>Seus Dados</h3>
+
+                <label for="nome-cliente" class="label-campo">Nome Completo:</label>
+                <input type="text" id="nome-cliente" class="campo-input" placeholder="Ex: João Silva" required>
+
+                <label for="endereco-cliente" class="label-campo">Endereço de Entrega:</label>
+                <input type="text" id="endereco-cliente" class="campo-input" placeholder="Rua, Número e Bairro" required>
+
+                <label for="pagamento-cliente" class="label-campo">Forma de Pagamento:</label>
+                <select id="pagamento-cliente" class="campo-input">
+                    <option value="pix">PIX (Aprovação Imediata)</option>
+                    <option value="cartao">Cartão de Crédito</option>
+                    <option value="boleto">Boleto Bancário</option>
+                </select>
+
+                <button type="submit" id="btn-finalizar" class="btn-comprar">Confirmar Pedido</button>
+            </form>
+
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <p>Projeto UrbanTee &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
